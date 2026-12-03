@@ -1,0 +1,15 @@
+[project]
+name = "fintech-payment-analysis"
+version = "0.1.0"
+description = "Exploratory data analysis, data cleaning and payment risk assessment for a fintech company."
+readme = "README.md"
+authors = [
+    { name = "Clemente Vives" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.4",
+    "pandas>=3.1.1",
+    "seaborn>=0.13.2",
+]
